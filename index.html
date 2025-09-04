@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Web Development Services</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f9;
+      color: #333;
+    }
+
+    body::before {
+      content: '';
+      background: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1470&q=80') no-repeat center center fixed;
+      background-size: cover;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0.1;
+      z-index: -1;
+    }
+
+    /* Menu Bar */
+    nav {
+      background: #005bb5;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      font-size: 1em;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffd700;
+    }
+
+    header {
+      background: linear-gradient(45deg, #0073e6, #005bb5);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+      animation: fadeInDown 1s ease;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.1em;
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    section h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+    }
+
+    ul.services {
+      list-style: none;
+      padding: 0;
+      margin: 0 auto;
+      max-width: 500px;
+      text-align: left;
+      animation: fadeIn 2s ease;
+    }
+
+    ul.services li {
+      background: #fff;
+      padding: 15px 20px;
+      margin: 10px 0;
+      border-left: 5px solid #0073e6;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      border-radius: 4px;
+      transition: transform 0.2s;
+    }
+
+    ul.services li:hover {
+      transform: translateX(10px);
+    }
+
+    .image-section {
+      margin: 40px 0;
+      animation: zoomIn 1.5s ease;
+    }
+
+    .image-section img {
+      max-width: 90%;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .about, .why-us {
+      max-width: 800px;
+      margin: 0 auto;
+      margin-top: 40px;
+      line-height: 1.6;
+      font-size: 1.1em;
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.8s ease;
+    }
+
+    .show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+    }
+
+    /* Animations */
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes zoomIn {
+      from { transform: scale(0.8); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8em;
+      }
+
+      nav {
+        flex-wrap: wrap;
+        text-align: center;
+      }
+
+      .about, .why-us {
+        padding: 20px;
+        font-size: 1em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Menu -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#why">Why Choose Us</a>
+    <a href="#services">Services</a>
+  </nav>
+
+  <!-- Header -->
+  <header id="home">
+    <h1>Welcome to Web Development Services</h1>
+    <p>Created by <strong>Sagar Sarvaiya</strong></p>
+  </header>
+
+  <!-- Services -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <ul class="services">
+      <li>✅ Website Design – Stunning, user-friendly websites</li>
+      <li>✅ Responsive Web Apps – Mobile-first, fast-loading apps</li>
+      <li>✅ E-commerce Development – Boost your online sales</li>
+      <li>✅ SEO & Digital Marketing – Grow your online presence</li>
+    </ul>
+  </section>
+
+  <!-- Image Section -->
+  <section class="image-section">
+    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1350&q=80" alt="Web Development Services">
+  </section>
+
+  <!-- About Us Section -->
+  <section class="about" id="about">
+    <h2>About Us</h2>
+    <p>
+      We are a team of passionate developers, designers, and digital strategists dedicated to building modern, responsive, and high-performance websites. With years of experience and a strong focus on client satisfaction, we transform ideas into interactive and successful digital products. Whether you're a startup, small business, or enterprise — we deliver solutions that work.
+    </p>
+  </section>
+
+  <!-- Why Choose Us Section -->
+  <section class="why-us" id="why">
+    <h2>Why Choose Us?</h2>
+    <p>
+      ✔️ Client-first Approach – Your success is our mission.<br>
+      ✔️ Fast & Secure Development – Optimized for speed and safety.<br>
+      ✔️ Modern Technologies – We use the latest tech stack.<br>
+      ✔️ Ongoing Support – We're here even after your site goes live.<br>
+      ✔️ Affordable Pricing – Quality service at a fair cost.
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Web Development Services | Designed by Sagar Sarvaiya</p>
+  </footer>
+
+  <!-- JavaScript for Scroll Animation -->
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+        }
+      });
+    });
+
+    const hiddenSections = document.querySelectorAll('.about, .why-us');
+    hiddenSections.forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
